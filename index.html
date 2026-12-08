@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AETHERON — Software Engineering Studio by Hanif Faiza Wijaya</title>
+  <meta name="description" content="AETHERON is a high-performance software development studio led by Hanif Faiza Wijaya, specializing in Laravel, Livewire, Node.js, MySQL, Tailwind CSS, and Agentic AI." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-top">
+      <span>AETHERON SYSTEMS // V4.2</span>
+      <span>HANIF FAIZA WIJAYA — STUDIO</span>
+    </div>
+    <div class="preloader-center">
+      <div class="preloader-brand">AETHERON <span>studio</span></div>
+      <div class="preloader-bar-wrap">
+        <div class="preloader-bar" id="preloaderBar"></div>
+      </div>
+    </div>
+    <div class="preloader-bottom">
+      <div class="preloader-counter" id="preloaderCounter">000%</div>
+      <div class="preloader-status" id="preloaderStatus">INITIALIZING TELEMETRY...</div>
+    </div>
+  </div>
+
+  <!-- 3-Point Editorial Navigation (landonorris.com style) -->
+  <header class="navbar" id="navbar">
+    <div class="nav-left">
+      <a href="#work" class="nav-store-btn" data-cursor="hover">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <path d="M16 10a4 4 0 0 1-8 0" />
+        </svg>
+        <span>WORKS</span>
+      </a>
+    </div>
+
+    <a href="#hero" class="nav-center-brand" data-cursor="hover" aria-label="Hanif Faiza Wijaya Home">
+      <span class="nav-monogram">Æ</span>
+      <span class="brand-wordmark">
+        <span class="light">HANIF</span><strong>FAIZA</strong>
+      </span>
+    </a>
+
+    <div class="nav-right">
+      <button class="nav-icon-menu-btn" id="menuOpenBtn" data-cursor="hover" aria-label="Open navigation menu">
+        <span class="menu-line menu-line--top"></span>
+        <span class="menu-line menu-line--bot"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Fullscreen Menu Overlay -->
+  <div class="menu-overlay" id="menuOverlay" aria-hidden="true">
+    <div class="menu-overlay-top">
+      <a href="#hero" class="nav-logo" id="menuLogo">
+        <span class="nav-logo-mark">Æ</span>
+        <span>AETHERON®</span>
+      </a>
+      <button class="menu-close-btn" id="menuCloseBtn" data-cursor="hover">CLOSE [ESC]</button>
+    </div>
+
+    <div class="menu-overlay-grid">
+      <ul class="menu-links">
+        <li class="menu-link-item"><a href="#hero" class="menu-nav-link" data-cursor="hover"><span class="idx">01</span> HOME</a></li>
+        <li class="menu-link-item"><a href="#manifesto" class="menu-nav-link" data-cursor="hover"><span class="idx">02</span> STUDIO &amp; SKILLS</a></li>
+        <li class="menu-link-item"><a href="#work" class="menu-nav-link" data-cursor="hover"><span class="idx">03</span> SELECTED WORK</a></li>
+        <li class="menu-link-item"><a href="#capabilities" class="menu-nav-link" data-cursor="hover"><span class="idx">04</span> CAPABILITIES</a></li>
+        <li class="menu-link-item"><a href="#contact" class="menu-nav-link" data-cursor="hover"><span class="idx">05</span> START A PROJECT</a></li>
+      </ul>
+
+      <div class="menu-meta-card">
+        <div class="tag-pill tag-pill--lime" style="width: fit-content;">LEAD ENGINEER</div>
+        <h3 class="font-display" style="font-size: 1.75rem; line-height: 1.1;">
+          Hanif Faiza Wijaya — Fullstack Web Developer.
+        </h3>
+        <p style="color: var(--ink-muted-dark); font-size: 0.95rem;">
+          Specializing in Laravel, Livewire, Node.js, MySQL, Tailwind CSS, RBAC security, and Agentic AI systems.
+        </p>
+        <div style="border-top: 1px solid var(--border-dark); padding-top: 1.25rem; display: flex; flex-direction: column; gap: 0.35rem; font-family: var(--font-mono); font-size: 0.8rem;">
+          <span style="color: var(--lime);">paijaa.my.id // AETHERON</span>
+          <span style="color: var(--ink-muted-dark);">IDN POLYTECHNIC — INDONESIA</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-overlay-bottom">
+      <span>© 2026 AETHERON BY HANIF FAIZA WIJAYA</span>
+      <span>LARAVEL // LIVEWIRE // NODE.JS // AI</span>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       01. HERO SECTION (landonorris.com Style: White Topographic + Centered Bust)
+       ===================================================================== -->
+  <section class="hero hero--lando" id="hero">
+    <!-- Subtle Topographic Contour Background -->
+    <svg class="hero-topo-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g fill="none" stroke="rgba(17, 17, 18, 0.085)" stroke-width="1.2">
+        <path d="M -80 180 C 120 110, 290 210, 260 390 C 230 560, 40 610, -90 520" />
+        <path d="M -60 240 C 80 180, 220 260, 200 390 C 180 500, 30 530, -70 460" />
+        <path d="M 160 -60 C 290 80, 560 95, 720 45 C 880 -5, 1120 65, 1260 -70" />
+        <path d="M 320 -50 C 440 50, 620 65, 720 28 C 820 -10, 990 40, 1110 -50" />
+        <path d="M 1520 140 C 1320 90, 1130 220, 1170 420 C 1210 610, 1390 660, 1540 540" />
+        <path d="M 1500 220 C 1350 180, 1220 270, 1250 410 C 1280 530, 1410 560, 1520 480" />
+        <path d="M 960 660 C 1100 590, 1280 680, 1340 930" />
+        <path d="M 40 720 C 160 640, 310 700, 340 930" />
+      </g>
+    </svg>
+
+    <!-- Centered Unframed Cutout Bust + Liquid Chrome -->
+    <div class="hero-bust-stage">
+      <div class="chrome-portrait-frame hero-bust-frame" id="chromePortraitFrame">
+        <img id="portraitBaseImg" src="assets/portrait-original.jpg" alt="Hanif Faiza Wijaya — Fullstack Software Engineer" class="portrait-base-img" />
+        <canvas id="chromePortraitCanvas" class="chrome-portrait-canvas" aria-hidden="true"></canvas>
+      </div>
+    </div>
+
+    <!-- Topmost Handwritten Signature Reveal Over Face (Scroll-Scrubbed) -->
+    <div class="signature-wrap hero-signature-overlay" id="heroSignature" aria-label="Hanif Faiza Wijaya digital signature">
+      <svg class="signature-svg signature-svg--hero" viewBox="0 0 320 185" aria-hidden="true">
+        <path class="sig-path" d="M 98 20 C 80 54, 70 105, 76 138 C 78 148, 92 146, 94 128 C 95 112, 82 104, 72 108 C 84 106, 98 112, 108 106 C 122 98, 128 112, 114 124 C 102 132, 96 122, 104 110 C 112 98, 126 106, 124 122 C 123 128, 134 126, 142 108 C 142 118, 141 128, 149 124 C 156 120, 160 108, 166 106 C 174 104, 186 104, 188 106 C 176 116, 164 126, 162 128 C 172 126, 188 128, 184 148 C 180 166, 158 174, 154 162 C 150 150, 174 134, 200 120 C 216 112, 224 104, 214 104 C 202 104, 198 122, 208 126 C 218 130, 228 114, 226 108 C 224 118, 226 126, 238 124 C 248 122, 258 116, 272 116" />
+        <circle class="sig-dot" cx="146" cy="86" r="5.5" />
+      </svg>
+    </div>
+
+    <!-- Bottom-Left Architectural Status Card (matching NEXT RACE badge) -->
+    <aside class="hero-next-card" aria-label="Availability and studio status">
+      <span class="hero-next-legend">NEXT BUILD</span>
+      <div class="hero-next-inner">
+        <strong>Q1 / Q2 2026</strong>
+        <span>Available for select projects.</span>
+      </div>
+      <div class="hero-next-emblem">Æ // LV · LW · AI</div>
+      <div class="hero-next-foot">AETHERON STUDIO / SINCE 2024</div>
+    </aside>
+
+    <!-- Bottom-Right TAP TO LOCK Control (matching landonorris.com) -->
+    <div class="hero-lock-control">
+      <span class="hero-lock-label" id="chromeStatusChip">TAP TO LOCK</span>
+      <button type="button" class="hero-lock-btn" id="heroLockBtn" aria-label="Toggle Liquid Chrome Lock" aria-pressed="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2" />
+          <path d="M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2" />
+          <path d="M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8" />
+          <path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" />
+        </svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- Kinetic Electric Lime Marquee -->
+  <div class="marquee-strip" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-item"><span>LARAVEL 12</span><span class="marquee-sep">//</span></div>
+      <div class="marquee-item"><span>LIVEWIRE 4</span><span class="marquee-sep">//</span></div>
+      <div class="marquee-item"><span>NODE.JS</span><span class="marquee-sep">//</span></div>
+      <div class="marquee-item"><span>MYSQL ARCHITECTURE</span><span class="marquee-sep">//</span></div>
+      <div class="marquee-item"><span>TAILWIND CSS</span><span class="marquee-sep">//</span></div>
+      <div class="marquee-item"><span>SEMANTIC HTML5</span><span class="marquee-sep">//</span></div>
+      <div class="marquee-item"><span>AGENTIC AI &amp; WEBHOOKS</span><span class="marquee-sep">//</span></div>
+      <div class="marquee-item"><span>LARAVEL 12</span><span class="marquee-sep">//</span></div>
+      <div class="marquee-item"><span>LIVEWIRE 4</span><span class="marquee-sep">//</span></div>
+      <div class="marquee-item"><span>NODE.JS</span><span class="marquee-sep">//</span></div>
+      <div class="marquee-item"><span>MYSQL ARCHITECTURE</span><span class="marquee-sep">//</span></div>
+      <div class="marquee-item"><span>TAILWIND CSS</span><span class="marquee-sep">//</span></div>
+      <div class="marquee-item"><span>SEMANTIC HTML5</span><span class="marquee-sep">//</span></div>
+      <div class="marquee-item"><span>AGENTIC AI &amp; WEBHOOKS</span><span class="marquee-sep">//</span></div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       02. MANIFESTO, FOUNDER & CORE SKILLS (Off-White #F5F5F0)
+       ===================================================================== -->
+  <section class="section-light" id="manifesto">
+    <div class="container">
+      <div class="manifesto-grid">
+        <div class="manifesto-left reveal">
+          <div class="studio-photo-frame studio-lab-frame">
+            <img src="assets/studio-lab.jpg" alt="AETHERON Minimalist Engineering Studio" loading="lazy" />
+            <div class="studio-photo-badge">LAB // 01 — ENGINEERING STUDIO</div>
+          </div>
+          <div style="display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: 0.72rem; color: var(--ink-muted-light);">
+            <span>IDN POLYTECHNIC (RPL)</span>
+            <span>2024 — PRESENT</span>
+          </div>
+        </div>
+
+        <div class="manifesto-right">
+          <div class="tag-pill tag-pill--light reveal" style="margin-bottom: 1.5rem;">
+            <span>01 // FOUNDER &amp; CORE SKILLS</span>
+          </div>
+
+          <h2 class="manifesto-headline reveal">
+            Clean logic, <span class="serif-accent">secure</span> systems, real-world impact.
+          </h2>
+
+          <p class="manifesto-lead reveal">
+            Led by <strong>Hanif Faiza Wijaya</strong> (Software Engineering at IDN Polytechnic &amp; 6-year alumni of Imam Bukhari Islamic Boarding School Solo), AETHERON combines boarding-school discipline with modern fullstack craftsmanship—specializing in <strong>Laravel, Livewire, semantic HTML5, Node.js, relational MySQL databases, and Role-Based Access Control (RBAC)</strong>.
+          </p>
+
+          <div class="stats-grid reveal">
+            <div class="stat-box">
+              <div class="stat-num">06<span>+</span></div>
+              <div class="stat-desc">Core Production Technologies</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">05<span>+</span></div>
+              <div class="stat-desc">Shipped Web &amp; AI Systems</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">3-Tier</div>
+              <div class="stat-desc">RBAC &amp; Validation Security</div>
+            </div>
+          </div>
+
+          <div class="reveal" style="margin-top: 2.25rem;">
+            <div class="font-mono-tech" style="font-size: 0.72rem; color: var(--ink-muted-light); letter-spacing: 0.1em; text-transform: uppercase;">
+              TECHNICAL ARSENAL // VERIFIED STACK
+            </div>
+            <div class="skills-matrix">
+              <div class="skill-card" data-cursor="hover">
+                <span class="skill-code">Lv</span>
+                <span class="skill-name">Laravel</span>
+                <span class="skill-role">Fullstack PHP</span>
+              </div>
+              <div class="skill-card" data-cursor="hover">
+                <span class="skill-code">Lw</span>
+                <span class="skill-name">Livewire</span>
+                <span class="skill-role">Reactive UI</span>
+              </div>
+              <div class="skill-card" data-cursor="hover">
+                <span class="skill-code">Ht</span>
+                <span class="skill-name">HTML5</span>
+                <span class="skill-role">Semantic Web</span>
+              </div>
+              <div class="skill-card" data-cursor="hover">
+                <span class="skill-code">No</span>
+                <span class="skill-name">Node.js</span>
+                <span class="skill-role">Runtime &amp; APIs</span>
+              </div>
+              <div class="skill-card" data-cursor="hover">
+                <span class="skill-code">My</span>
+                <span class="skill-name">MySQL</span>
+                <span class="skill-role">Relational DB</span>
+              </div>
+              <div class="skill-card" data-cursor="hover">
+                <span class="skill-code">Tw</span>
+                <span class="skill-name">Tailwind CSS</span>
+                <span class="skill-role">Design Systems</span>
+              </div>
+              <div class="skill-card" data-cursor="hover">
+                <span class="skill-code">Rb</span>
+                <span class="skill-name">RBAC &amp; Auth</span>
+                <span class="skill-role">Security &amp; Roles</span>
+              </div>
+              <div class="skill-card" data-cursor="hover">
+                <span class="skill-code">Ai</span>
+                <span class="skill-name">Agentic AI</span>
+                <span class="skill-role">LLM &amp; Webhooks</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal" style="margin-top: 2.5rem; display: flex; gap: 1.5rem; flex-wrap: wrap; align-items: center; justify-content: space-between;">
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap; align-items: center;">
+              <a href="#work" class="btn-lime" style="background: var(--ink-dark); color: var(--lime);" data-cursor="hover">
+                <span>VIEW SHIPPED PROJECTS</span>
+                <span>→</span>
+              </a>
+              <a href="https://paijaa.my.id/" target="_blank" rel="noopener noreferrer" class="font-mono-tech" style="font-size: 0.78rem; color: var(--ink-dark); text-decoration: underline;">
+                PORTFOLIO ARCHIVE: PAIJAA.MY.ID ↗
+              </a>
+            </div>
+
+            <div class="signature-wrap reveal" id="manifestoSignature">
+              <svg class="signature-svg signature-svg--dark" viewBox="0 0 320 185" aria-label="Hanif Faiza Wijaya signature">
+                <path class="sig-path" d="M 98 20 C 80 54, 70 105, 76 138 C 78 148, 92 146, 94 128 C 95 112, 82 104, 72 108 C 84 106, 98 112, 108 106 C 122 98, 128 112, 114 124 C 102 132, 96 122, 104 110 C 112 98, 126 106, 124 122 C 123 128, 134 126, 142 108 C 142 118, 141 128, 149 124 C 156 120, 160 108, 166 106 C 174 104, 186 104, 188 106 C 176 116, 164 126, 162 128 C 172 126, 188 128, 184 148 C 180 166, 158 174, 154 162 C 150 150, 174 134, 200 120 C 216 112, 224 104, 214 104 C 202 104, 198 122, 208 126 C 218 130, 228 114, 226 108 C 224 118, 226 126, 238 124 C 248 122, 258 116, 272 116" />
+                <circle class="sig-dot" cx="146" cy="86" r="5.5" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       03. SELECTED WORK — STICKY HORIZONTAL GALLERY (Dark #111112)
+       ===================================================================== -->
+  <section class="work-scroll-section" id="work">
+    <div class="work-sticky">
+      <div class="work-header-row">
+        <div>
+          <span class="tag-pill tag-pill--dark" style="margin-bottom: 0.75rem;">02 // HORIZONTAL ARCHIVE</span>
+          <h2 class="section-title">
+            SELECTED <span class="serif-word">works</span>
+          </h2>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn is-active" data-filter="all" data-cursor="hover">ALL (04)</button>
+          <button class="filter-btn" data-filter="laravel" data-cursor="hover">LARAVEL &amp; WEB</button>
+          <button class="filter-btn" data-filter="ai" data-cursor="hover">AI &amp; AGENTS</button>
+          <button class="filter-btn" data-filter="saas" data-cursor="hover">SAAS &amp; TECH</button>
+        </div>
+      </div>
+
+      <div class="work-track-viewport">
+        <div class="work-horizontal-track" id="workTrack">
+          <!-- Project 1: E-Report -->
+          <article class="project-card" data-category="laravel" data-project-id="ereport" data-cursor="label" data-cursor-text="VIEW CASE">
+            <div class="project-media">
+              <img src="assets/project-nexus.jpg" alt="E-Report Grievance System" loading="lazy" />
+              <span class="project-year-badge">2026 // CIVIC TECH</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta-top">
+                <span>PUBLIC SERVICE PORTAL</span>
+                <span>CASE 001</span>
+              </div>
+              <h3 class="project-title">E-Report Grievance System</h3>
+              <p class="project-summary">
+                Public service complaint portal with automatic ticket generation, phased progress tracking, 3-tier RBAC, and secure image proof validation.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">Laravel</span>
+                <span class="project-tag">Livewire</span>
+                <span class="project-tag">MySQL</span>
+                <span class="project-tag">HTML5</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Taskora -->
+          <article class="project-card" data-category="saas" data-project-id="taskora" data-cursor="label" data-cursor-text="VIEW CASE">
+            <div class="project-media">
+              <img src="assets/project-velo.jpg" alt="Taskora Team Workflow Platform" loading="lazy" />
+              <span class="project-year-badge">2026 // TEAM SAAS</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta-top">
+                <span>TASK &amp; WORKFLOW SAAS</span>
+                <span>CASE 002</span>
+              </div>
+              <h3 class="project-title">Taskora Collaborative Workspace</h3>
+              <p class="project-summary">
+                Collaborative team task management app featuring dynamic task delegation, customizable progress lifecycles, and Livewire-powered UI.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">Laravel 12</span>
+                <span class="project-tag">Livewire 4</span>
+                <span class="project-tag">Tailwind CSS</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Jarvis & Hermes Agent -->
+          <article class="project-card" data-category="ai" data-project-id="agentic" data-cursor="label" data-cursor-text="VIEW CASE">
+            <div class="project-media">
+              <img src="assets/project-synapse.jpg" alt="Jarvis Assistant and Hermes Agent" loading="lazy" />
+              <span class="project-year-badge">2026 // AGENTIC AI</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta-top">
+                <span>AUTONOMOUS AI SUITE</span>
+                <span>CASE 003</span>
+              </div>
+              <h3 class="project-title">Jarvis Assistant &amp; Hermes Agent</h3>
+              <p class="project-summary">
+                Dual AI automation suite: Jarvis for Node.js LLM voice &amp; task orchestration, and Hermes Agent for autonomous webhook &amp; CLI workflows.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">Node.js</span>
+                <span class="project-tag">Python CLI</span>
+                <span class="project-tag">LLM API</span>
+                <span class="project-tag">Webhooks</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Futsal Trainer -->
+          <article class="project-card" data-category="laravel" data-project-id="futsal" data-cursor="label" data-cursor-text="VIEW CASE">
+            <div class="project-media">
+              <img src="assets/project-velo.jpg" alt="Futsal Trainer Sports Tech" loading="lazy" style="filter: hue-rotate(18deg) contrast(1.1);" />
+              <span class="project-year-badge">2025 // SPORTS TECH</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta-top">
+                <span>FUTSALPRO PLATFORM</span>
+                <span>CASE 004</span>
+              </div>
+              <h3 class="project-title">Futsal Trainer Tactical OS</h3>
+              <p class="project-summary">
+                Digital futsal coaching platform with training session scheduling, tactical drill catalogs, athletic progress tracking, and coach evaluations.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">Laravel</span>
+                <span class="project-tag">Livewire</span>
+                <span class="project-tag">MySQL</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="work-scroll-progress">
+        <span>SCROLL TO EXPLORE ARCHIVE →</span>
+        <div class="work-progress-track">
+          <div class="work-progress-fill" id="workProgressFill"></div>
+        </div>
+        <span id="workProgressPct">00%</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       04. CAPABILITIES & STACK (Off-White #F5F5F0 Strict Grid Discipline)
+       ===================================================================== -->
+  <section class="section-light" id="capabilities">
+    <div class="container">
+      <div class="work-header-row reveal" style="margin-bottom: 1.5rem;">
+        <div>
+          <span class="tag-pill tag-pill--light" style="margin-bottom: 1rem;">03 // DISCIPLINES</span>
+          <h2 class="section-title" style="color: var(--ink-dark);">
+            CORE <span class="serif-word" style="color: #5d7300;">capabilities</span>
+          </h2>
+        </div>
+        <p style="max-width: 400px; color: var(--ink-muted-light); font-size: 0.95rem;">
+          Full-lifecycle web engineering—from relational MySQL schemas and RBAC security to reactive Livewire UIs and autonomous AI agents.
+        </p>
+      </div>
+
+      <div class="capabilities-list">
+        <div class="capability-row reveal" data-cursor="hover">
+          <div class="capability-idx">01 //</div>
+          <div class="capability-name">Laravel &amp; Livewire Systems</div>
+          <div class="capability-desc">
+            End-to-end fullstack web applications built with Laravel 12 and Livewire 4—delivering reactive server-driven interfaces without bloated frontend overhead.
+          </div>
+          <div class="capability-arrow">↗</div>
+        </div>
+
+        <div class="capability-row reveal" data-cursor="hover">
+          <div class="capability-idx">02 //</div>
+          <div class="capability-name">MySQL &amp; RBAC Security</div>
+          <div class="capability-desc">
+            Normalized relational database architecture, multi-tier Role-Based Access Control (RBAC), strict input/media validation, and clean audit trails.
+          </div>
+          <div class="capability-arrow">↗</div>
+        </div>
+
+        <div class="capability-row reveal" data-cursor="hover">
+          <div class="capability-idx">03 //</div>
+          <div class="capability-name">Node.js &amp; Agentic AI Bots</div>
+          <div class="capability-desc">
+            LLM-powered assistants, webhook automation bots, voice/speech interfaces, and CLI workflow agents using Node.js and Python.
+          </div>
+          <div class="capability-arrow">↗</div>
+        </div>
+
+        <div class="capability-row reveal" data-cursor="hover">
+          <div class="capability-idx">04 //</div>
+          <div class="capability-name">Tailwind CSS &amp; Semantic HTML5</div>
+          <div class="capability-desc">
+            Editorial-grade interfaces, accessible semantic HTML5 markup, custom responsive layouts, and tactile micro-interactions.
+          </div>
+          <div class="capability-arrow">↗</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       05. TELEMETRY PROCESS (Dark #111112)
+       ===================================================================== -->
+  <section class="section-dark" id="process" style="border-top: 1px solid var(--border-dark);">
+    <div class="container">
+      <div class="reveal">
+        <span class="tag-pill tag-pill--dark" style="margin-bottom: 1rem;">04 // METHODOLOGY</span>
+        <h2 class="section-title">
+          SPRINT <span class="serif-word">telemetry</span>
+        </h2>
+      </div>
+
+      <div class="process-grid">
+        <div class="process-card reveal" data-cursor="hover">
+          <span class="process-step-num">PHASE 01 // WK 1</span>
+          <h3 class="process-title">DISCOVER &amp; MODEL</h3>
+          <p class="process-text">
+            Workflow mapping, user role definition (RBAC), and relational MySQL schema modeling before writing production code.
+          </p>
+        </div>
+
+        <div class="process-card reveal" data-cursor="hover">
+          <span class="process-step-num">PHASE 02 // WK 2</span>
+          <h3 class="process-title">ARCHITECT &amp; UI</h3>
+          <p class="process-text">
+            Semantic HTML5 + Tailwind CSS component systems paired with clean Laravel routes, controllers, and Livewire reactive states.
+          </p>
+        </div>
+
+        <div class="process-card reveal" data-cursor="hover">
+          <span class="process-step-num">PHASE 03 // WK 3–6</span>
+          <h3 class="process-title">BUILD &amp; AUTOMATE</h3>
+          <p class="process-text">
+            Iterative feature sprints, Pest automated feature testing, Node.js/webhook integrations, and rigorous security validation.
+          </p>
+        </div>
+
+        <div class="process-card reveal" data-cursor="hover">
+          <span class="process-step-num">PHASE 04 // LAUNCH</span>
+          <h3 class="process-title">DEPLOY &amp; SCALE</h3>
+          <p class="process-text">
+            Production optimization, query tuning, clean documentation, and reliable post-launch support.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       06. HIGH-VOLTAGE CTA & INQUIRY (Electric Lime #D2FF00)
+       ===================================================================== -->
+  <section class="cta-section" id="contact">
+    <div class="cta-grid">
+      <div class="reveal">
+        <span class="tag-pill" style="background: var(--ink-dark); color: var(--lime); margin-bottom: 1.5rem;">
+          05 // INITIATE PROJECT
+        </span>
+        <h2 class="cta-headline">
+          LET’S BUILD YOUR <span class="serif-word">flagship</span> SYSTEM.
+        </h2>
+        <p style="font-size: 1.1rem; max-width: 500px; line-height: 1.6; color: #222220; margin-bottom: 2rem;">
+          Need a custom Laravel platform, reactive Livewire dashboard, or autonomous AI workflow? Send your brief to Hanif Faiza Wijaya and the AETHERON team.
+        </p>
+        <div style="display: flex; flex-direction: column; gap: 0.4rem; font-family: var(--font-mono); font-size: 0.85rem; font-weight: 600;">
+          <span>FOUNDER: HANIF FAIZA WIJAYA</span>
+          <span>ARCHIVE: HTTPS://PAIJAA.MY.ID</span>
+        </div>
+      </div>
+
+      <form class="cta-form-card reveal" id="contactForm">
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+          <span class="font-mono-tech" style="font-size: 0.75rem; color: var(--lime);">PROJECT BRIEF // DISPATCH</span>
+          <span class="pulse-dot"></span>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="clientName">Your Name / Organization</label>
+          <input class="form-input" id="clientName" type="text" placeholder="e.g. Budi Santoso — PT Maju Digital" required />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="clientEmail">Work Email</label>
+          <input class="form-input" id="clientEmail" type="email" placeholder="name@company.com" required />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="projectScope">Primary Scope</label>
+          <select class="form-select" id="projectScope">
+            <option value="Laravel & Livewire Web App">Laravel &amp; Livewire Web App</option>
+            <option value="SaaS & Team Workflow Platform">SaaS &amp; Team Workflow Platform</option>
+            <option value="Node.js & Agentic AI Automation">Node.js &amp; Agentic AI Automation</option>
+            <option value="UI/UX & Tailwind CSS Frontend">UI/UX &amp; Tailwind CSS Frontend</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="projectBrief">Mission Brief</label>
+          <textarea class="form-textarea" id="projectBrief" rows="3" placeholder="Tell us about your timeline, goals, and technical requirements..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-lime" style="width: 100%; justify-content: center;" data-cursor="hover">
+          <span>TRANSMIT BRIEF</span>
+          <span>→</span>
+        </button>
+
+        <div id="formFeedback" style="display: none; font-family: var(--font-mono); font-size: 0.8rem; color: var(--lime); text-align: center; padding-top: 0.5rem;"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       07. FOOTER
+       ===================================================================== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div>
+        <a href="#hero" class="nav-logo" style="margin-bottom: 1rem;">
+          <span class="nav-logo-mark">Æ</span>
+          <span>AETHERON®</span>
+        </a>
+        <p style="color: var(--ink-muted-dark); font-size: 0.9rem; max-width: 300px; line-height: 1.6;">
+          Software engineering studio led by Hanif Faiza Wijaya—crafting Laravel, Livewire, Node.js, and Agentic AI products.
+        </p>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Navigation</div>
+        <ul class="footer-links">
+          <li><a href="#manifesto">Studio &amp; Skills</a></li>
+          <li><a href="#work">Selected Work</a></li>
+          <li><a href="#capabilities">Capabilities</a></li>
+          <li><a href="#process">Methodology</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Core Stack</div>
+        <ul class="footer-links">
+          <li><a href="#manifesto">Laravel &amp; Livewire</a></li>
+          <li><a href="#manifesto">Node.js &amp; Agentic AI</a></li>
+          <li><a href="#manifesto">MySQL &amp; RBAC Security</a></li>
+          <li><a href="#manifesto">HTML5 &amp; Tailwind CSS</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Connect</div>
+        <ul class="footer-links">
+          <li><a href="#contact">Start a Project</a></li>
+          <li><a href="https://paijaa.my.id/" target="_blank" rel="noopener noreferrer">paijaa.my.id</a></li>
+          <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub // Hanif F.W.</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-wordmark">AETHERON</div>
+
+    <div class="footer-bottom">
+      <span>© 2026 AETHERON BY HANIF FAIZA WIJAYA. ALL RIGHTS RESERVED.</span>
+      <span>BUILT WITH PRECISION // LARAVEL • LIVEWIRE • NODE.JS</span>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div class="modal-backdrop" id="caseModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <button class="modal-close" id="modalCloseBtn" aria-label="Close case study">✕</button>
+      <img class="modal-img" id="modalImg" src="" alt="" />
+      <div style="display: flex; gap: 0.75rem; align-items: center; margin-bottom: 0.75rem;">
+        <span class="tag-pill tag-pill--lime" id="modalCategory">LARAVEL</span>
+        <span class="font-mono-tech" style="font-size: 0.75rem; color: var(--ink-muted-dark);" id="modalClient">CLIENT</span>
+      </div>
+      <h3 class="font-display" id="modalTitle" style="font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 800; letter-spacing: -0.03em; margin-bottom: 0.85rem;"></h3>
+      <p id="modalDesc" style="color: rgba(245, 245, 240, 0.8); line-height: 1.65; font-size: 1rem;"></p>
+
+      <div class="modal-metrics" id="modalMetrics"></div>
+
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-top: 1.5rem;">
+        <div class="project-tags" id="modalTags" style="padding-top: 0;"></div>
+        <a href="#contact" class="btn-lime" id="modalCtaBtn">
+          <span>BUILD SIMILAR SYSTEM</span>
+          <span>→</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
